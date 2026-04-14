@@ -23,43 +23,16 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             SafariCompose101Theme {
-                 LoginScreen()
+
             }
         }
     }
 }
 
 
-
-@Composable
-fun MyApp(){
-    Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-        Greeting(
-            name = "Android",
-            modifier = Modifier.padding(innerPadding)
-        )
-    }
-}
-
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Column{
-        Text(
-            text = "Hello $name!",
-            modifier = modifier
-        )
-        Text(
-            text = "Hello World $name!",
-            modifier = modifier
-        )
-    }
-
-}
-
 @Preview(showBackground = true)
 @Composable
 fun GreetingPreview() {
     SafariCompose101Theme {
-        Greeting("Android")
     }
 }
